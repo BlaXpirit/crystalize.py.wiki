@@ -1,2 +1,4 @@
 - [Chipmunk](https://github.com/BlaXpirit/crystal-raw-chipmunk)
 - [PCRE](https://gist.github.com/BlaXpirit/136d5d5fc9f3f531d663)
+- [OpenGL](https://github.com/BlaXpirit/crystal-raw-gl)
+- [JACK](https://bpaste.net/show/5a573945ace9)
